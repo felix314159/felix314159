@@ -5,7 +5,7 @@ I'm an experienced software engineer and Linux kernel contributor with a PhD in 
 ### Notable Contributions (not a complete list)
 
 * [Linux Kernel](https://github.com/torvalds/linux)
-    * 🚨 [CVE-2026-99900](https://nvd.nist.gov/vuln/detail/cve-2026-99900), [libceph: reject mismatched CRUSH weight-set sizes](https://redirect.github.com/torvalds/linux/commit/d8fc89b5bfe4cb3aebe4c8a818247d11291b841c)
+    * 🚨 [CVE-2026-99900](https://nvd.nist.gov/vuln/detail/cve-2026-99900) 🚨, [libceph: reject mismatched CRUSH weight-set sizes](https://redirect.github.com/torvalds/linux/commit/d8fc89b5bfe4cb3aebe4c8a818247d11291b841c)
     * [CVE-2026-80758](https://nvd.nist.gov/vuln/detail/cve-2026-80758), [Fix a futex private-hash use-after-free](https://redirect.github.com/torvalds/linux/commit/1c7efabfbaf796f11000a46094a69955a01ec6cc)
     * [CVE-2026-139480](https://nvd.nist.gov/vuln/detail/cve-2026-139480), [wifi: mm81x: validate YAPS receive framing](https://redirect.github.com/torvalds/linux/commit/7e6689cbbf9e6040e4ce38656a126459aa994f68)
 * [Google syzkaller](https://github.com/google/syzkaller)
