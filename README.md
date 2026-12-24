@@ -8,7 +8,7 @@ I'm an experienced software engineer and Linux kernel contributor with a PhD in 
     * 🚨 [CVE-2026-99900](https://nvd.nist.gov/vuln/detail/cve-2026-99900) 🚨, [libceph: reject mismatched CRUSH weight-set sizes](https://redirect.github.com/torvalds/linux/commit/d8fc89b5bfe4cb3aebe4c8a818247d11291b841c)
     * [CVE-2026-80758](https://nvd.nist.gov/vuln/detail/cve-2026-80758), [Fix a futex private-hash use-after-free](https://redirect.github.com/torvalds/linux/commit/1c7efabfbaf796f11000a46094a69955a01ec6cc), 💸 Awarded $500 via Google's Patch Hunter [Bug Bounty](https://redirect.github.com/google/bughunters/blob/main/patch-rewards-program/rewarded-patches/torvalds/597871465.md)
     * [CVE-2026-139480](https://nvd.nist.gov/vuln/detail/cve-2026-139480), [wifi: mm81x: validate YAPS receive framing](https://redirect.github.com/torvalds/linux/commit/7e6689cbbf9e6040e4ce38656a126459aa994f68)
-    * [can: j1939: avoid address-claim timer deadlock](https://redirect.github.com/torvalds/linux/commit/32ef7b4de77b3462b1d784efecd2fcfd79ac9884)
+    * [CVE-2026-157443](https://nvd.nist.gov/vuln/detail/cve-2026-157443), [can: j1939: avoid address-claim timer deadlock](https://redirect.github.com/torvalds/linux/commit/32ef7b4de77b3462b1d784efecd2fcfd79ac9884)
     * [net: x25: shut down T20 timer before freeing neighbour](https://redirect.github.com/torvalds/linux/commit/60c044ad1c45fce00fb2966ed97865d7c9c4ab61)
 * [rocq](https://github.com/rocq-prover/rocq)
     * [rocqchk: fix soundness bug accepting proofs of False through forged delta aliases](https://redirect.github.com/rocq-prover/rocq/pull/22456)
